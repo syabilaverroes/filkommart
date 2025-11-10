@@ -78,7 +78,7 @@ public class filkommart255150407111025 {
         System.out.println("==================================================");
         System.out.printf("%40s %n", "Terimakasih Telah Berbelanja di");
         System.out.printf("%30s %n", "Muhammad Syabil Averroes");
-
+        String nama = "syobil";
         input.close();
     }
 }
